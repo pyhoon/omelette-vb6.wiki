@@ -14,3 +14,9 @@ Welcome to the omelette wiki!
 (Note: Visual Basic 6.0 must be installed and path configured correctly)
 
 ![Command Line](https://github.com/pyhoon/omelette/blob/master/Source/Preview/Omelette_Command-Line.png)
+
+![Omelette-Admin](https://github.com/pyhoon/omelette/blob/master/Source/Preview/Omelette-Admin.png)
+
+![Omelette-Login](https://github.com/pyhoon/omelette/blob/master/Source/Preview/Omelette-Login.png)
+
+![Omelette-Dashboard](https://github.com/pyhoon/omelette/blob/master/Source/Preview/Omelette-Dashboard.png)
